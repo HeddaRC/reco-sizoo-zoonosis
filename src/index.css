@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F8FAFC] text-[#595959] antialiased;
+  }
+
+  /* Tablas y campos de carga usan Roboto: más compacta y legible para datos */
+  table,
+  input,
+  select,
+  textarea {
+    font-family: Roboto, system-ui, 'Segoe UI', sans-serif;
+  }
+}
